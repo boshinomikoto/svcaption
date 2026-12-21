@@ -3,7 +3,7 @@
 
 set -e
 
-APP_NAME="cap"
+APP_NAME="svcap"
 
 APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
