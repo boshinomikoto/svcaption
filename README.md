@@ -31,4 +31,15 @@ svcap -h
 chmod +x install.sh
 ./install.sh
 ```
+## Uninstallation
 
+**Windows**
+```powershell
+.\uninstall.bat
+```
+
+**Linux / macOS**
+```bash
+chmod +x uninstall.sh
+./uninstall.sh
+```
